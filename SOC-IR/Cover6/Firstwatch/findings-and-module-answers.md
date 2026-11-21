@@ -204,3 +204,79 @@ Further investigation is required to determine if user `jchen` conducted further
 
     Combining all three controls provides stronger protection by reducing the opportunity for password-based attacks, limiting repeated attempts, and improving the likelihood of detecting a successful compromise.
 </details>
+
+## Day 4: Command & Control (Completed 11/20/26)
+<details>
+  <summary><strong>Pcap Investigation</strong></summary>
+  
+  - 67.205.138.164 sent a total of 20 GET requests to Odapeeka web server (104.248.231.191)
+  - The web server consistently responded with the same structure that contained JSON data, including sleep command and agent identifier jchen. The beacon parameter increment by 1 with each request-response flow.
+  - Statistics show each request-response stream occurred at 30-second intervals with minimal jitter. 
+
+    <kbd>
+      <img src="./images/fw-d4-01.png">
+    </kbd>
+    These characteristics support periodic C2 beaconing behavior.
+    
+</details>
+
+<details>
+  <summary><strong>Splunk Investigation</strong></summary>
+  
+  - Two client IPs were observed communicating with the Odapeeka server. `185.220.101.44` and `67.205.138.164`.
+  - `185.220.101.44` was observed conducting web scans and nothing further. 
+  - IP address `67.205.138.164` has consistently shown progressive activity since Day 1.
+  - The following interesting HTTP requests were observed from client `67.205.138.164`
+    - `GET RANSOM_NOTE.html` x9
+    - `POST /upload/exfil.tar.gz.enc` x1
+    - `GET /c2/beacon.php?id=jchen&beacon=23&ts=1787541090` x24
+
+    <kbd>
+      <img src="./images/fw-d4-02.png">
+    </kbd>
+
+    <kbd>
+      <img src="./images/fw-d4-03.png">
+    </kbd>
+
+  - For the `beacon.php` requests, the first one was observed on `8-24-26 at 02:59:59`. Last one at `03:11:30`. A total of 11 minutes and 31 seconds. Each request occurring at an average of 30 second intervals, with a jitter of 1.4 seconds. 
+  - For the `RANSOM_NOTE.html` requests, the first one was observed on `8-27-26 at 5:05:00`. `Last one at 05:10:20`. A total of 5 minutes and 20 seconds. Each request occurring at an average of 40 second intervals, with 0 jitter.
+  
+</details>
+
+### Module Questions and Answers
+<details>
+  <summary>Q1. How many check-ins were there, over what period, and at what average interval? </summary>
+
+  - 24 requests, over 11m31s, with an average interval of 30s
+
+</details>
+
+<details>
+  <summary>Q2. Which way do these requests travel, and how do you know from the log format? </summary>
+
+  - The requests are inbound to the Odapeeka web server. The clientip field identifies `67.205.138.164` as the requesting client, and the raw HTTP log records `GET` requests to `/c2/beacon.php`. The available logs establish the direction of the requests, but do not show the corresponding HTTP responses.
+  
+</details>
+
+<details>
+  <summary>Q3. What does the id=jchen parameter suggest, and why is it only a suggestion? </summary>
+
+  - user `jchen` was established from Day 3 as the account that was compromised and had a successful login result. It doesn't mean `jchen` is the one actually conducting the activity.
+  
+</details>
+
+<details>
+  <summary>Q4. What would you need (which sensor or log) to see outbound connections from Odapeeka? </summary>
+
+  - Firewall logs can show outbound connections, including destination IPs and ports. DNS logs can provide additional context by showing outbound queries and the domains being resolved. EDR telemetry may also provide browser history, process activity, and network connection details that help identify which applications or processes initiated outbound communication. Correlating these sources can establish a much richer picture of outbound traffic behavior than relying on firewall logs alone.
+
+</details>
+
+<details>
+  <summary>Q5. Write a one-line detection idea for this pattern that doesn’t rely on the URL being called “beacon.” </summary>
+
+  - Rather than relying on URL strings, we need to detect behavior. For beaconing, we can write a detection that identifies an internal host making repeated HTTP requests to the same external destination at regular intervals over a defined observation window. We can calculate the time between consecutive requests and use the consistency of those intervals (jitter) to identify potential beaconing behavior. If the pattern meets defined thresholds for the minimum number of requests and timing consistency, the detection can generate an alert for further investigation.
+  If I'm using Splunk as my SIEM, I would use the query from this module as a starting point for building the detection and eventually tuning it to account for legitimate recurring traffic.
+
+</details>
