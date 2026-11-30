@@ -152,10 +152,9 @@ Python · Bash
 | Splunk | VirustTotal  | CyberChef | MITRE ATT&CK | Python | Windows | AI Supply Chain |
 | Wazuh | AbuseIPdb | WireShark | Cyber Kill Chain | Bash | Linux ||
 ||Talos Threat Intel |  | NIST Incident Response | KQL | VMWare ||
-|||| SANS Incident Response | SPL | VirtualBox ||
+|| IBM X-Force || SANS Incident Response | SPL | VirtualBox ||
 |||||| Docker ||
 |||||| Raspberry Pi ||
-|| IBM X-Force |||||||
 
 ## About Me
 
