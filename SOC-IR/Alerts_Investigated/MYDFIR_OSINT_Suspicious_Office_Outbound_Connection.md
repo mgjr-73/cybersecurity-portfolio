@@ -18,11 +18,23 @@ File Hash: 15ce7d3c879975ca81777cf58f47409283e34ec1fe8e966fde608bc7eda16646
 
 ## IP Reputation
 
-- **Current reputation**: VirusTotal and AbuseIPDB did not indicate significant current malicious activity. AbuseIPDB reported a 0% abuse confidence score with no abuse reports, while Cisco Talos returned a neutral classification.
+- **Current reputation**: VirusTotal and AbuseIPDB did not indicate significant current malicious activity. AbuseIPDB reported a 0% abuse confidence score with no abuse reports.
+
+   ![VirusTotal IP reputation check](images/mydfir_osint1/mydfir-d38-01.png)
+
+   ![AbuseIPDB IP reputation check](images/mydfir_osint1/mydfir-d38-02.png)
+
+   Cisco Talos returned a neutral classification.
+   ![Cisco Talos IP reputation check](images/mydfir_osint1/mydfir-d38-03.png)
+
 
 - **Infrastructure ownership**: VirusTotal, AbuseIPDB, and Talos identify the IP address as belonging to EDIS Infrastructure, an Austrian hosting and internet infrastructure provider (ASN AS57169). This identifies the network provider, not necessarily the party operating the destination service.
 
+   ![VirusTotal Historical WHOIS](images/mydfir_osint1/mydfir-d38-04.png)
+
 - **Historical DNS activity**: VirusTotal Passive DNS records show that the IP resolved to domains associated with `direct888[.]net` around the alert date of `January 5, 2024`. Some historical records showed higher vendor detection counts than the current IP reputation results.
+
+   ![VirusTotal Passive DNS](images/mydfir_osint1/mydfir-d38-05.png)
 
 - **Historical context**: The alert is dated `January 5, 2024`, while the latest VirusTotal analysis shown in the investigation is from `November 2026`. Current reputation results may not reflect the IP's reputation or activity at the time of the alert.
 
@@ -32,14 +44,22 @@ File Hash: 15ce7d3c879975ca81777cf58f47409283e34ec1fe8e966fde608bc7eda16646
 - **File identification:** The SHA-256 hash provided in the original alert identifies an Office Open XML document in VirusTotal.
     
 - **Detection results:** VirusTotal reported 36/65 security vendors detecting the sample, with multiple vendors classifying it as a Trojan. This provides strong evidence that the file is malicious or at least highly suspicious.
+
+   ![VirusTotal file reputation](images/mydfir_osint1/mydfir-d38-06.png)
     
 - **File history:** VirusTotal reports a creation timestamp of January 4, 2024, and a first submission date of January 5, 2024. The submission date coincides with the alert date, although this does not establish when or where the file was first introduced to the organization.
     
 - **Related files and names:** VirusTotal lists several filenames associated with the sample, including names containing the beginning of the alert's SHA-256 hash. The full hash should be compared before treating any similarly named file as an identical sample.
+
+   ![VirusTotal related filenames](images/mydfir_osint1/mydfir-d38-07.png)
     
 - **Network relationships:** The sample's VirusTotal relations include contacted URLs and domains associated with `direct888[.]net`. These relationships provide additional indicators for network searches. They do not independently establish that the client's endpoint contacted every listed URL or domain.
+
+   ![VirusTotal URLs and domains](images/mydfir_osint1/mydfir-d38-08.png)
     
 - **Dropped files:** VirusTotal reports a Windows shortcut file named `document.LNK` among the sample's dropped files. Its target, command-line arguments, and execution behavior would need to be examined to understand its purpose.
+
+   ![VirusTotal dropped files](images/mydfir_osint1/mydfir-d38-09.png)
     
 - **Threat intelligence:** VirusTotal community references and IBM X-Force related intelligence associate the sample with SideWinder APT activity. This is a potential threat actor association, not independently confirmed attribution.
     
