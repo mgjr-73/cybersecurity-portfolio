@@ -15,3 +15,16 @@ Happy building!!!
 - [Raspberry Pi 4 Cyber Lab](./Raspberry_Pi/)
 
   A headless physical device that runs 24/7 and only accessible via ssh. Initially built to learn OWASP web application security by running a docker instance of Webgoat/Webwolf. Yes, you can totally use a VM but where's the fun in that? Plus, you have to give up some of the RAM on your host machine. I presented this lab to the Cover6 Community Meetup - First Time Speaker session on 10/28/26. [Check out the slide deck HERE](./Raspberry_Pi/Raspberry_Pi_Cyber_Lab_15_Minute_Talk.md).
+
+- [Wazuh Lab](../SOC-IR/MYDFIR/Wazuh-Challenge/)
+  
+  The Wazuh lab was built as part of a free 7-Day challenge by the [MYDFIR SOC Community](https://www.skool.com/mydfir-community/about). It involved deploying three virtual machines in VMWare: one Wazuh server and two endpoints with Wazuh agents. The exercises covered dashboard creation, simulated attacks to generate endpoint telemetry, detection and alert rule development, File Integrity Monitoring (FIM), and Active Response. This lab will serve as a foundation for future projects.
+
+- [MYDFIR Forge Lab](../SOC-IR/MYDFIR/SOC_Accelerator/) 
+
+   This lab was built in preparation for the SOC Accelerator course offered by the [MYDFIR Forge Community](https://www.skool.com/signup?ref=cd5ee62b10bc47bea1b4d0c17ba7be5f) (NOTE: This is separate from the MYDFIR SOC Community). his lab was built in preparation for the SOC Accelerator course offered by the MYDFIR Forge Community. (Note: This is a separate community from the MYDFIR SOC Community.)
+
+   The lab consists of five virtual machines running in VirtualBox:
+   - One Splunk server
+   - Two endpoints equipped with Splunk Forwarders, Suricata, and Zeek
+   - Two isolated malware analysis VMs: REMnux and FLARE-VM
