@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1600"
+   height="950"
+   viewBox="0 0 1600 950"
+   version="1.1"
+   id="svg39"
+   sodipodi:docname="vmware_lab_topology.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   inkscape:export-filename="..\MYDFIR_Wazuh_Topo.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview39"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.98210526"
+     inkscape:cx="786.57557"
+     inkscape:cy="476.01822"
+     inkscape:window-width="1920"
+     inkscape:window-height="1177"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer6"
+     inkscape:export-bgcolor="#ffffffff" />
+  <defs
+     id="defs3">
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <style
+       id="style1">
+      text { font-family: Inter, 'Segoe UI', Arial, sans-serif; fill: #17263b; }
+      .title { font-size: 36px; font-weight: 750; }
+      .head { font-size: 25px; font-weight: 700; }
+      .subhead { font-size: 19px; font-weight: 650; }
+      .body { font-size: 19px; }
+      .small { font-size: 16px; }
+      .muted { fill: #53647a; }
+      .panel { stroke-width: 2; }
+      .line { fill: none; stroke: #2764a5; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke-dasharray: 10 8; }
+    </style>
+    <marker
+       id="arrowBlue"
+       markerWidth="10"
+       markerHeight="10"
+       refX="8"
+       refY="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#2764a5"
+         id="path1" />
+    </marker>
+    <marker
+       id="arrowRed"
+       markerWidth="10"
+       markerHeight="10"
+       refX="8"
+       refY="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#d84b4b"
+         id="path2" />
+    </marker>
+    <marker
+       id="arrowPurple"
+       markerWidth="10"
+       markerHeight="10"
+       refX="8"
+       refY="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#7950b5"
+         id="path3" />
+    </marker>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer6"
+     inkscape:label="Layer 1">
+    <rect
+       style="fill:#f7f7de;stroke-width:2"
+       id="rect1"
+       width="1382.7439"
+       height="943.89069"
+       x="94.694534"
+       y="3.0546625"
+       rx="16.683012" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="Host BG"
+     sodipodi:insensitive="true">
+    <rect
+       x="224.74226"
+       y="229.95662"
+       width="350.6012"
+       height="273.46295"
+       rx="24.041224"
+       fill="#f0efff"
+       stroke="#9a8be8"
+       class="panel"
+       id="rect4" />
+  </g>
+  <text
+     x="800"
+     y="80.400856"
+     text-anchor="middle"
+     class="title"
+     id="text3">MYDFIR Wazuh Lab Topology — NAT Network</text>
+  <!-- Host -->
+  <text
+     x="311.04498"
+     y="278.31189"
+     class="head"
+     id="text5"
+     style="font-size:21.3333px">Windows 10 Host</text>
+  <rect
+     x="344.7652"
+     y="295.30707"
+     width="102.40953"
+     height="61.700752"
+     rx="7.2289081"
+     fill="#dbeafe"
+     stroke="#3978b8"
+     stroke-width="1.74388"
+     id="rect5" />
+  <rect
+     x="353.80133"
+     y="303.72079"
+     width="84.337265"
+     height="43.751442"
+     rx="3.0120451"
+     fill="#4c8bc7"
+     id="rect6"
+     style="stroke-width:0.581292" />
+  <path
+     d="m 395.96999,303.72081 v 43.75145 m -42.16863,-21.87573 h 84.33726"
+     stroke="#dceeff"
+     stroke-width="1.74388"
+     id="path6" />
+  <path
+     d="m 332.71704,360.37332 h 126.50589 l -12.04818,9.53557 H 344.76522 Z"
+     fill="#53647a"
+     id="path7"
+     style="stroke-width:0.581292" />
+  <text
+     x="394.95175"
+     y="399.72668"
+     text-anchor="middle"
+     class="subhead"
+     id="text7">Physical computer</text>
+  <text
+     x="320.20898"
+     y="443.97964"
+     class="body"
+     id="text9"
+     style="font-size:13.3333px" />
+  <text
+     x="109.98177"
+     y="430.32153"
+     class="small muted"
+     id="text11"
+     style="font-size:13.3333px" />
+  <text
+     x="109.98178"
+     y="486.03003"
+     class="small muted"
+     id="text13"
+     style="font-size:13.3333px" />
+  <!-- Internet -->
+  <path
+     d="m 1006.5005,194.85638 c -16.99997,-24 3,-46 25,-39 13,-30 59,-26 67,2 29,-2 42,25 27,41 z"
+     fill="#d9efff"
+     stroke="#5ba4e6"
+     stroke-width="3"
+     id="path13" />
+  <text
+     x="1066.5006"
+     y="225.85637"
+     text-anchor="middle"
+     class="subhead"
+     id="text14">Internet</text>
+  <!-- NAT network -->
+  <!-- host connection -->
+  <!-- VM network area -->
+  <!-- Ubuntu VM -->
+  <!-- Windows VM -->
+  <!-- Forwarding paths -->
+  <!-- Footer note -->
+  <text
+     x="638.89929"
+     y="144.67212"
+     class="subhead"
+     id="text35"
+     style="stroke-width:0.854528">Topology notes</text>
+  <text
+     x="638.89929"
+     y="169.45343"
+     class="small"
+     id="text36"
+     style="font-size:13.3333px;stroke-width:0.854528"><tspan
+       sodipodi:role="line"
+       id="tspan42"
+       x="638.89929"
+       y="169.45343">NAT Network provides outbound internet and</tspan><tspan
+       sodipodi:role="line"
+       x="638.89929"
+       y="186.12006"
+       id="tspan6">VM-to-VM connectivity.</tspan></text>
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Triangle);marker-end:url(#Triangle)"
+     d="m 586.46997,382.54095 256.66014,1.35868"
+     id="path43"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.94881;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Triangle);marker-end:url(#Triangle)"
+     d="m 1068.1136,236.88656 v 82.17542"
+     id="path44"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="VM background">
+    <rect
+       x="777.68048"
+       y="409.17273"
+       width="569.97156"
+       height="442.4801"
+       rx="16.051119"
+       fill="#edf8ff"
+       stroke="#7dc3ef"
+       stroke-width="1.80609"
+       stroke-dasharray="10, 8"
+       id="rect19"
+       sodipodi:insensitive="true" />
+    <text
+       x="933.98138"
+       y="492.22693"
+       class="subhead"
+       id="text20"
+       style="stroke-width:0.600302">VMs attached to NAT Network</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="VMs">
+    <rect
+       x="823.80096"
+       y="531.56476"
+       width="234.3918"
+       height="138.76874"
+       rx="12.006036"
+       fill="#ffffff"
+       stroke="#4789c8"
+       stroke-width="1.50075"
+       id="rect21" />
+    <circle
+       cx="859.81903"
+       cy="567.58289"
+       r="17.408751"
+       fill="#e95420"
+       id="circle21"
+       style="stroke-width:0.600302" />
+    <circle
+       cx="859.81903"
+       cy="567.58289"
+       r="9.6048279"
+       fill="none"
+       stroke="#ffffff"
+       stroke-width="3.00151"
+       id="circle22" />
+    <circle
+       cx="859.81903"
+       cy="567.58289"
+       r="3.001509"
+       fill="#ffffff"
+       id="circle23"
+       style="stroke-width:0.600302" />
+    <text
+       x="889.83411"
+       y="563.3808"
+       class="head"
+       id="text23"
+       style="font-size:21.3333px;stroke-width:0.600302"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         x="889.83411"
+         y="563.3808">Ubuntu Server</tspan></text>
+    <text
+       x="926.21594"
+       y="706.4649"
+       class="body"
+       id="text25"
+       style="font-size:13.3333px;white-space:pre;inline-size:168.598;display:inline;stroke-width:0.600302"
+       transform="translate(-78.403001,-87.856377)"
+       xml:space="preserve"><tspan
+         x="926.21594"
+         y="706.4649"
+         id="tspan8">• Wazuh Server</tspan></text>
+    <rect
+       x="1074.8645"
+       y="531.56476"
+       width="229.3007"
+       height="139.78697"
+       rx="12.006036"
+       fill="#ffffff"
+       stroke="#4789c8"
+       stroke-width="1.50075"
+       id="rect28" />
+    <rect
+       x="1098.8766"
+       y="551.37476"
+       width="34.817501"
+       height="34.817501"
+       rx="3.001509"
+       fill="#1683cf"
+       id="rect29"
+       style="stroke-width:0.600302" />
+    <path
+       d="m 1103.0788,555.57686 12.006,-1.8009 v 13.80694 h -12.006 z m 15.0075,-2.4012 11.4058,-1.80091 v 16.20815 h -11.4058 z m -15.0075,18.00905 h 12.006 v 12.00603 l -12.006,-1.8009 z m 15.0075,0 h 11.4058 v 13.80694 l -11.4058,-1.80091 z"
+       fill="#ffffff"
+       id="path29"
+       style="stroke-width:0.600302" />
+    <text
+       x="1146.9006"
+       y="563.3808"
+       class="head"
+       id="text29"
+       style="font-size:21.3333px;stroke-width:0.600302">Windows 10</text>
+    <text
+       x="1098.8766"
+       y="618.02032"
+       class="body"
+       id="text32"
+       style="font-size:13.3333px;stroke-width:0.600302"><tspan
+         sodipodi:role="line"
+         x="1098.8766"
+         y="618.02032"
+         id="tspan4">• Wazuh Agent</tspan><tspan
+         sodipodi:role="line"
+         x="1098.8766"
+         y="634.68695"
+         id="tspan7">• Sysmon</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:13.3333px;font-family:Inter, 'Segoe UI', Arial, sans-serif;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:2;stroke-dasharray:none"
+       x="1147.1011"
+       y="583.37134"
+       id="text45-8"><tspan
+         sodipodi:role="line"
+         id="tspan45-2"
+         x="1147.1011"
+         y="583.37134">Win10 192.168.228.134</tspan></text>
+    <rect
+       x="824.73535"
+       y="685.3313"
+       width="234.3918"
+       height="138.76874"
+       rx="12.006036"
+       fill="#ffffff"
+       stroke="#4789c8"
+       stroke-width="1.50075"
+       id="rect21-5" />
+    <circle
+       cx="860.75342"
+       cy="721.34943"
+       r="17.408751"
+       fill="#e95420"
+       id="circle21-5"
+       style="stroke-width:0.600302" />
+    <circle
+       cx="860.75342"
+       cy="721.34943"
+       r="9.6048279"
+       fill="none"
+       stroke="#ffffff"
+       stroke-width="3.00151"
+       id="circle22-1" />
+    <circle
+       cx="860.75342"
+       cy="721.34943"
+       r="3.001509"
+       fill="#ffffff"
+       id="circle23-7"
+       style="stroke-width:0.600302" />
+    <text
+       x="892.76849"
+       y="717.14734"
+       class="head"
+       id="text23-1"
+       style="font-weight:700;font-size:21.3333px;font-family:Inter, 'Segoe UI', Arial, sans-serif;fill:#17263b;stroke-width:0.600302">Ubuntu Dsktp</text>
+    <text
+       x="926.21594"
+       y="706.4649"
+       class="body"
+       id="text25-1"
+       style="font-size:13.3333px;font-family:Inter, 'Segoe UI', Arial, sans-serif;white-space:pre;inline-size:168.598;display:inline;fill:#17263b;stroke-width:0.600302"
+       transform="translate(-77.468595,65.910165)"
+       xml:space="preserve"><tspan
+         x="926.21594"
+         y="706.4649"
+         id="tspan9">• Wazuh Agent
+</tspan><tspan
+         x="926.21594"
+         y="723.13155"
+         id="tspan10">• Sysmon</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:13.3333px;font-family:Inter, 'Segoe UI', Arial, sans-serif;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:2;stroke-dasharray:none"
+       x="891.04156"
+       y="735.89948"
+       id="text45-2"><tspan
+         sodipodi:role="line"
+         id="tspan45-7"
+         x="891.04156"
+         y="735.89948">Ubuntu1 192.168.228.133</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:13.3333px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:2;stroke-dasharray:none"
+       x="884.10718"
+       y="582.13293"
+       id="text45"><tspan
+         sodipodi:role="line"
+         id="tspan45"
+         x="884.10718"
+         y="582.13293">UbuntuSVR 192.168.228.128</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 2">
+    <rect
+       x="854.39917"
+       y="330.57272"
+       width="417.07529"
+       height="120.84269"
+       rx="16.683012"
+       fill="#def7e5"
+       stroke="#4ba76b"
+       class="panel"
+       id="rect14" />
+    <circle
+       cx="920.46625"
+       cy="396.91318"
+       r="36"
+       fill="#267c52"
+       id="circle14" />
+    <path
+       d="m 920.46624,370.91319 v 52 m -26,-26 h 52 m -36,-16 10,-10 10,10 m -20,32 10,10 10,-10 m -26,-26 -10,10 10,10 m 32,-20 10,10 -10,10"
+       stroke="#ffffff"
+       stroke-width="4"
+       fill="none"
+       stroke-linecap="round"
+       id="path15" />
+    <text
+       x="980.46625"
+       y="378.91318"
+       class="head"
+       id="text15"
+       style="font-size:21.3333px">VMWare NAT Network</text>
+    <text
+       x="976.39337"
+       y="407.7106"
+       class="small muted"
+       id="text18"
+       style="font-size:13.3333px">DHCP enabled • VM-to-VM communication</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="Malware VMs" />
+</svg>

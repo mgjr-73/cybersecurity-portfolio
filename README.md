@@ -153,7 +153,7 @@ Python · Bash
 | Wazuh | AbuseIPdb | WireShark | Cyber Kill Chain | Bash | Linux ||
 ||Talos Threat Intel |  | NIST Incident Response | KQL | VMWare ||
 || IBM X-Force || SANS Incident Response | SPL | VirtualBox ||
-|||||| Docker ||
+|| |||| Docker ||
 |||||| Raspberry Pi ||
 
 ## About Me
