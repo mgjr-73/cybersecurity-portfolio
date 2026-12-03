@@ -20,12 +20,14 @@
 
 4. Examine the posts on the Notice Board. You should be able to deduce which users are legitmate so you can rule them out of the new users you noted earlier in (2) and (3).
 
+   <img src="./images/thm-aoc-d1-04.png" />
+
    Clues for your notes:
    - Somebody just joined the team.
    - Something routine happens in the wee hours.
    - Who seems to be in charge of IT?  
 
-   <img src="./images/thm-aoc-d1-04.png" />
+   
 
 5. Examine the emails. Two of them can confirm the legitimacy of the account users that logged in the night before, so you can rule them out.
 
