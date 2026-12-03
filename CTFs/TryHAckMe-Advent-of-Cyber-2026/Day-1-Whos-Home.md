@@ -12,7 +12,7 @@
    <img src="./images/thm-aoc-d1-01.png" />
    <img src="./images/thm-aoc-d1-02.png" />
 
-2. In the Event Viewer, filter for 4720, and take note of each new account created, INCLUDING the Subject account that create it. There should be only three.
+2. In the Event Viewer, filter for 4720, and take note of each new account created, INCLUDING the Subject account that created it. There should be only three.
 
    <img src="./images/thm-aoc-d1-03.png" />
 
