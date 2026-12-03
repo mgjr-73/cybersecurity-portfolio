@@ -16,9 +16,14 @@
 
    <img src="./images/thm-aoc-d1-03.png" />
 
-3. Change the filter keyword to 4624. You are given a time window for login activity so focus on that time span. you should be able to identify three accounts.
+3. Change the filter keyword to 4624. You are given a time window for login activity so focus on that time span. You should be able to identify three accounts.  
 
-4. Examine the posts on the Notice Board. You should be able to deduce which users are legitmate so you can rule them out of the new users you noted earlier in (2).
+4. Examine the posts on the Notice Board. You should be able to deduce which users are legitmate so you can rule them out of the new users you noted earlier in (2) and (3).
+
+   Clues for your notes:
+   - Somebody just joined the team.
+   - Something routine happens in the wee hours.
+   - Who seems to be in charge of IT?  
 
    <img src="./images/thm-aoc-d1-04.png" />
 
