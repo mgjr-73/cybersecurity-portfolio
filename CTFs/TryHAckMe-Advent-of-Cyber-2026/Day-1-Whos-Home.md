@@ -29,7 +29,7 @@
 
    
 
-5. Examine the emails. Two of them can confirm the legitimacy of the account users that logged in the night before, so you can rule them out.
+5. Examine the emails. Two of them can confirm the legitimacy of the account users that logged in the night before, so you can rule them out. The clues from (4) can be handy here.
 
    <img src="./images/thm-aoc-d1-05.png" />
 
