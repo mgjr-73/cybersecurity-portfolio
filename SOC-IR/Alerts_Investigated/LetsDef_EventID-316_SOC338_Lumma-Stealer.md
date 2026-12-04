@@ -45,7 +45,7 @@ Following the SOC playbook, I began by examining the email and its contents, the
 - **09:44 AM:** Phishing email received from `update@windows-update.site` with the subject "Upgrade your system to Windows 11 Pro for FREE."
 - **11:26 PM:** Endpoint logs recorded subsequent outbound HTTPS activity associated with the suspicious destination.
 
-On March 13, 2025, at 11:26 PM, (timezone not specified),  an an inbound email alert involving a message sent to `dylan@letsdefend.io` from `update@windows-update.site` on host `Dylan` at `172.16.17.216`. The email contained a link presented as a free Windows 11 Pro upgrade. Review of the email showed no attachments, but hovering over the upgrade button revealed a link to `windows-update.site`, which warranted further investigation.
+On March 13, 2025, at 9:44 AM, (timezone not specified), an inbound email alert was triggered involving a message sent to `dylan@letsdefend.io` from `update@windows-update.site` on host `Dylan` at `172.16.17.216`. The email contained a link presented as a free Windows 11 Pro upgrade. Review of the email showed no attachments, but hovering over the upgrade button revealed a link to `windows-update.site`, which warranted further investigation.
 
 Threat-intelligence checks provided additional context about the sender infrastructure and destination domain. Although the SMTP IP reputation results were not conclusive across all sources, the domain was identified as suspicious and appeared on the Cisco Talos Block List.
 
