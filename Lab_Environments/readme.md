@@ -22,7 +22,7 @@ Happy building!!!
 
 - [MYDFIR Forge Lab](../SOC-IR/MYDFIR/SOC_Accelerator/) 
 
-   This lab was built in preparation for the SOC Accelerator course offered by the [MYDFIR Forge Community](https://www.skool.com/signup?ref=cd5ee62b10bc47bea1b4d0c17ba7be5f) (NOTE: This is separate from the MYDFIR SOC Community). his lab was built in preparation for the SOC Accelerator course offered by the MYDFIR Forge Community. (Note: This is a separate community from the MYDFIR SOC Community.)
+   This lab was built in preparation for the SOC Accelerator course offered by the [MYDFIR Forge Community](https://www.skool.com/signup?ref=cd5ee62b10bc47bea1b4d0c17ba7be5f) (NOTE: This is separate from the MYDFIR SOC Community).
 
    The lab consists of five virtual machines running in VirtualBox:
    - One Splunk server
