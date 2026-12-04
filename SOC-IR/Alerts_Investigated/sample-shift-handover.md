@@ -46,7 +46,7 @@ The following is a mock hand-off from alerts I've investigated on different plat
 
 ### Watch items
 
-- Phishing from lookalike senders such as update@windows-update.site. Check mail for similar domains.
+- Phishing from lookalike senders such as update@windows-update[.]site. Check mail for similar domains.
 
 ### Environment notes
 
