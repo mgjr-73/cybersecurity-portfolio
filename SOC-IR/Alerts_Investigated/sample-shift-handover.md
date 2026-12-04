@@ -21,7 +21,7 @@ The following is a mock hand-off from alerts I've investigated on different plat
 
 **To**: Ana Lyst, Shift A (Day)
 
-**Time**: [timestamp]
+**Time**: 2026-11-30, 07:45:00 (+05:00)
 
 ### Open cases
 
