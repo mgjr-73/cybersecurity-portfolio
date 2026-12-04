@@ -29,8 +29,8 @@ The following is a mock hand-off from alerts I've investigated on different plat
 
     - **Status**: Escalated to Tier 2. Endpoint contained.
     - **Verdict so far**: True Positive. Phishing email and link access confirmed.
-    - **Not yet established**: whether the obfuscated PowerShell launcher (mshta.exe) executed, and whether a payload, persistence, or credential theft followed.
-    - **Next actions (Tier 2)**: examine the launcher's command and process tree. Search other endpoints for windows-update.site and SMTP IP 132[.]232[.]40.201[.] Confirm the phishing email is removed from other mailboxes.
+    - **Not yet established**: whether the obfuscated PowerShell launcher (`mshta.exe`) executed, and whether a payload, persistence, or credential theft followed.
+    - **Next actions (Tier 2)**: examine the launcher's command and process tree. Search other endpoints for windows-update[.]site and SMTP IP 132[.]232[.]40.201[.] Confirm the phishing email is removed from other mailboxes.
     - **Hold**: keep the endpoint contained until Tier 2 confirms it is safe to return to service.
 
 2. **Suspicious Office outbound connection (MYDFIR lab exercise)**
