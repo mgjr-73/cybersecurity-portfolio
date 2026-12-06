@@ -1,6 +1,6 @@
 # Cybersecurity Portfolio
 
-Hands-on cybersecurity investigations, security labs, and technical projects documenting my development as a security practitioner.
+This portfolio documents hands-on cybersecurity investigations, security labs, and technical projects documenting my development as a security practitioner.
 
 My focus is on developing and strengthening the security mindset to be able to ask the pertinent questions and seek answers methodically: **what happened, how the evidence supports that conclusion, and what I would investigate next.**
 
@@ -156,10 +156,3 @@ Python · Bash
 || |||| Docker ||
 |||||| Raspberry Pi ||
 
-## About Me
-
-I'm building toward a career in **Security Operations and Incident Response**, with an emphasis on investigation, evidence analysis, and understanding adversary behavior.
-
-This portfolio documents that development through hands-on labs, investigations, and technical projects.
-
-[LinkedIn](https://www.linkedin.com/in/mario-gozum-8575126a/) · [Cybersecurity Blog](https://secplusreview.wordpress.com/)
