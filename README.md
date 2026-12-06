@@ -146,13 +146,3 @@ Splunk · ELK · KQL · Wireshark · Security Onion
 Python · Bash
 ---
 -->
-## Tools and Frameworks Exposure
-| SIEM | IR | Forensics  | Frameworks | Lang/Script | Platforms | AI Security
-|---|---|---|---|---|---|---|
-| Splunk | VirustTotal  | CyberChef | MITRE ATT&CK | Python | Windows | AI Supply Chain |
-| Wazuh | AbuseIPdb | WireShark | Cyber Kill Chain | Bash | Linux ||
-||Talos Threat Intel |  | NIST Incident Response | KQL | VMWare ||
-|| IBM X-Force || SANS Incident Response | SPL | VirtualBox ||
-|| |||| Docker ||
-|||||| Raspberry Pi ||
-
