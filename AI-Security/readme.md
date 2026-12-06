@@ -1,4 +1,4 @@
-# Overview
+# 🤖 AI Security
 
 This section documents my ongoing learning and hands-on exploration of AI security, including threat modeling, prompt security, AI supply-chain attacks, data poisoning, and the security risks associated with agentic AI systems.
 

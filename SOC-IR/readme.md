@@ -1,4 +1,4 @@
-# SOC & Incident Response
+# 🔎 SOC & Incident Response
 
 Hands-on investigations focused on analyzing security events,
 understanding attacker behavior, and determining appropriate
