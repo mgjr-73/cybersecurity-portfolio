@@ -17,7 +17,7 @@ response actions.
 - Detection analysis
 
 ## Projects
-- [Alerts Investigated](./Alerts_Investigated/)
+- [Investigated Cases](./Investigations/)
 - [Cover6](./Cover6)
 - [MYDFIR](./MYDFIR)
 <!--
