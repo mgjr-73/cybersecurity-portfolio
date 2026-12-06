@@ -33,6 +33,6 @@
 
    <img src="./images/thm-aoc-d1-05.png" />
 
-6. At this point, you should be left with one user account that does not have an alibi. The flag will be revealed once you disable the suspicious account.
+6. At this point, you should be left with one user account that does not have an alibi. The flag will be revealed once you disable the suspicious account...
 
    <img src="./images/thm-aoc-d1-06.png" />
