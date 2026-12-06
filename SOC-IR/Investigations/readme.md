@@ -15,5 +15,6 @@ When appropriate, I will also publish a companion blog post exploring the invest
 | Alert | MYDFIR | [Suspicious Office Outbound Connections](MYDFIR_OSINT_Suspicious_Office_Outbound_Connection.md) | - |
 | Alert | TryHackMe | [Unusual Outbound HTTPS Traffic Detected](../../AI-Security/supply_chain_compromise_investigation.md) | [Go ➡️](https://secplusreview.wordpress.com/?p=1801) |
  Email Analysis | MYDFIR | [BTLO: The Planet's Prestige](../MYDFIR/SOC_Accelerator/Day_0_First_Win-Email_Analysis.md) | - |
+ | Ransomware | Cover6 | [First Watch: Odapeeka Ransomware Investigation](../Cover6/Firstwatch/) | [Go ➡️](https://secplusreview.wordpress.com/tag/first-watch/)
 
 - [Sample Shift Handoff](sample-shift-handover.md)
