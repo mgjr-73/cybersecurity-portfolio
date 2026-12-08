@@ -12,3 +12,7 @@ In order to adhere to the CTF guidelines, I will not share answers and reveal sc
 - Day 6
 - Day 7
 - Day 8
+
+&nbsp;
+
+[Back to Main Page →](https://github.com/mgjr-73)

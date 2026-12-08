@@ -36,3 +36,8 @@ You can view my daily findings and answers to module questions [HERE](./findings
 - Day 5
 - Day 6
 - Day 7
+
+
+&nbsp;
+
+[Back to Main Page →](https://github.com/mgjr-73)

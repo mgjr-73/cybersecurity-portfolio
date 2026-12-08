@@ -10,3 +10,7 @@ Three challenges were dropped in October but as part of the September challenges
 - Web Recon
 - Crypto & Encoding
 - Linux Fundamentals
+
+&nbsp;
+
+[Back to Main Page →](https://github.com/mgjr-73)

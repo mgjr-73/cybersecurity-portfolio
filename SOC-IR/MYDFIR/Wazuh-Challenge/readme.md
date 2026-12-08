@@ -14,3 +14,8 @@ Learning activities include:
 You can build yours too! Here's the complete YouTube playlist for the [Wazuh SOC Analyst Challenge](https://www.youtube.com/show/VLPLR6URv8tFDJE?sbp=KgtkdUVpYlJHWU1Ib0AB)
 # Topology
 <img src="./images/vmware_lab_topology.svg" />
+
+
+&nbsp;
+
+[Back to Main Page →](https://github.com/mgjr-73)

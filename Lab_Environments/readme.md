@@ -25,3 +25,8 @@ Happy building!!!
 - [MYDFIR Forge Lab](../SOC-IR/MYDFIR/SOC_Accelerator/) 
 
    This lab was built in preparation for the SOC Accelerator course offered by the [MYDFIR Forge Community](https://www.skool.com/signup?ref=cd5ee62b10bc47bea1b4d0c17ba7be5f) (NOTE: This is separate from the MYDFIR SOC Community). The lab consists of five virtual machines running in VirtualBox: one Splunk server, two endpoints equipped with Splunk Forwarders, Suricata, and Zeek, and two isolated malware analysis VMs - REMnux and FLARE-VM.
+
+
+&nbsp;
+
+[Back to Main Page →](https://github.com/mgjr-73)

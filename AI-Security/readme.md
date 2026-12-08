@@ -11,3 +11,8 @@ This is an evolving collection of lab notes, investigations, research, and pract
 | Lab | Companion Blog |
 |---|---|
 | [TryHackMe Challenge: Payload](./supply_chain_compromise_investigation.md) | [Investigating An AI Supply Chain Compromise](https://secplusreview.wordpress.com/?p=1801) |
+
+
+&nbsp;
+
+[Back to Main Page →](https://github.com/mgjr-73)

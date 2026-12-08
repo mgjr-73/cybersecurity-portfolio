@@ -18,3 +18,7 @@ When appropriate, I will also publish a companion blog post exploring the invest
  | Ransomware | Cover6 | [First Watch: Odapeeka Ransomware Investigation](../Cover6/Firstwatch/) | [Go ➡️](https://secplusreview.wordpress.com/tag/first-watch/)
 
 - [Sample Shift Handoff](sample-shift-handover.md)
+
+&nbsp;
+
+[Back to Main Page →](https://github.com/mgjr-73)
