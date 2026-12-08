@@ -19,7 +19,8 @@
 
    The games are fairly easy to solve as long as you understand the learning material.
 
-   The games walk through how attackers exploit weak passwords utilzing methods in order of complexity, with the top being the fastest:
+   The games walk through how attackers exploit weak passwords utilizing methods in order of complexity, with the top being the fastest:
+   
     1. Using a list of common/famous passwords as a tool argument or manually if working with a short list.
     2. Using a dictionary file as a tool argument.
     3. Using a combination of words and numbers that humans tend to use because it's easier to remember. The attacker typically does some reconnaissance on the target to come up with possible combinations.
