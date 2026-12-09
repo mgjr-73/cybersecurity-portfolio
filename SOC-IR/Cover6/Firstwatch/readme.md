@@ -32,7 +32,7 @@ You can view my daily findings and answers to module questions [HERE](./findings
 - [Day 1](https://secplusreview.wordpress.com/2026/10/31/cover6-first-watch-field-notes-day-1-reconnaissance/)
 - [Day 2](https://secplusreview.wordpress.com/2026/11/07/cover6-first-watch-field-notes-day-2-web-enumeration/)
 - [Day 3](https://secplusreview.wordpress.com/2026/11/14/cover6-first-watch-field-notes-day3-initial-access/)
-- Day 4
+- [Day 4](https://secplusreview.wordpress.com/2026/11/22/cover6-first-watch-field-notes-day-4-command-control/)
 - Day 5
 - Day 6
 - Day 7
