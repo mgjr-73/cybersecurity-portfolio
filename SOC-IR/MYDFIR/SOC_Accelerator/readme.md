@@ -4,7 +4,7 @@ The environment enables the student analyst to get consistent reps in the tools 
 
 I will share only selected days that I think have been impactful in my learning journey.
 
-### Program Features
+### MYDFIR Forge Program Features
 - 90-Day SOC Accelerator
 - Live SOC Simulator
 - DFIR training
