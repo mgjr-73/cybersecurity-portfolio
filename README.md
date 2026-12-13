@@ -41,7 +41,7 @@ From time to time I might be able to join CTF events. This section contains walk
 
 Purpose-built lab walkthroughs.
 
-[Explore Lab Environments →](./Lab_Environments/)
+[Explore Lab Environments →](./Lab-Environments/)
 
 ---
 <!--
