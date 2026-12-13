@@ -16,7 +16,7 @@
 
 **Prepared By:** Mario Gozum / Analyst (Independent Security Assessment | Home Lab)
 
-**Disclaimer:This vulnerability assessment was conducted in a controlled home lab using a Windows 10 Enterprise Evaluation virtual machine (version 21H2). The report focuses on selected findings to demonstrate vulnerability analysis, risk prioritization, and remediation recommendations. It is not intended to represent a comprehensive security assessment.**
+**DISCLAIMER: This vulnerability assessment was conducted in a controlled home lab using a Windows 10 Enterprise Evaluation virtual machine (version 21H2). The report focuses on selected findings to demonstrate vulnerability analysis, risk prioritization, and remediation recommendations. It is not intended to represent a comprehensive security assessment.**
 
 **The operating system's end-of-life (EOL) status is acknowledged as a significant security concern but is treated separately from the patch-level findings discussed in this report.**
 
