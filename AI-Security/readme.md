@@ -10,7 +10,7 @@ This is an evolving collection of lab notes, investigations, research, and pract
 
 | Lab | Companion Blog |
 |---|---|
-| [TryHackMe Challenge: Payload](./supply_chain_compromise_investigation.md) | [Investigating An AI Supply Chain Compromise](https://secplusreview.wordpress.com/?p=1801) |
+| [TryHackMe Challenge: Payload](./supply-chain-compromise-investigation.md) | [Investigating An AI Supply Chain Compromise](https://secplusreview.wordpress.com/?p=1801) |
 
 
 &nbsp;
