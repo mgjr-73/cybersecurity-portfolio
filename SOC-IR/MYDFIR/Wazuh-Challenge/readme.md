@@ -9,7 +9,7 @@ Learning activities include:
 - Building SOC dashboards.
 - Setting up File Integrity Monitoring (FIM) and creating a custom detection rule.
 - Configuring Active Response.
-- Investigating alerts and creating [analyst reports](./analyst_reports.md).
+- Investigating alerts and creating [analyst reports](./analyst-reports.md).
 
 You can build yours too! Here's the complete YouTube playlist for the [Wazuh SOC Analyst Challenge](https://www.youtube.com/show/VLPLR6URv8tFDJE?sbp=KgtkdUVpYlJHWU1Ib0AB)
 # Topology
