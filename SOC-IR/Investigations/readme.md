@@ -10,11 +10,11 @@ When appropriate, I will also publish a companion blog post exploring the invest
 
 | Type | Platform | Description | Companion Blog |
 |---|---|---|---|
-| Alert | LetsDefend | [EventID 117: SOC167 LS Command Detected](LetsDef_EventID-117_SOC167_LS_Command_Detected_In_Request.md) | - |
-| Alert | LetsDefend | [EventID 316: SOC338 Lumma Stealer](LetsDef_EventID-316_SOC338_Lumma-Stealer.md) | [Go ➡️](https://secplusreview.wordpress.com/2026/11/20/investigation-notes-letsdefend-alert-soc338-lumma-stealer-dll-side-loading-via-click-fix-phishing/) |
-| Alert | MYDFIR | [Suspicious Office Outbound Connections](MYDFIR_OSINT_Suspicious_Office_Outbound_Connection.md) | - |
-| Alert | TryHackMe | [Unusual Outbound HTTPS Traffic Detected](../../AI-Security/supply_chain_compromise_investigation.md) | [Go ➡️](https://secplusreview.wordpress.com/?p=1801) |
- Email Analysis | MYDFIR | [BTLO: The Planet's Prestige](../MYDFIR/SOC_Accelerator/Day_0_First_Win-Email_Analysis.md) | - |
+| Alert | LetsDefend | [EventID 117: SOC167 LS Command Detected](LetsDef-EventID-117-SOC167-LS-Command-Detected-In-Request.md) | - |
+| Alert | LetsDefend | [EventID 316: SOC338 Lumma Stealer](LetsDef-EventID-316-SOC338-Lumma-Stealer.md) | [Go ➡️](https://secplusreview.wordpress.com/2026/11/20/investigation-notes-letsdefend-alert-soc338-lumma-stealer-dll-side-loading-via-click-fix-phishing/) |
+| Alert | MYDFIR | [Suspicious Office Outbound Connections](MYDFIR-OSINT-Suspicious-Office-Outbound-Connection.md) | - |
+| Alert | TryHackMe | [Unusual Outbound HTTPS Traffic Detected](../../AI-Security/supply-chain-compromise-investigation.md) | [Go ➡️](https://secplusreview.wordpress.com/?p=1801) |
+ Email Analysis | MYDFIR | [BTLO: The Planet's Prestige](../MYDFIR/SOC-Accelerator/Day-0-First-Win-Email-Analysis.md) | - |
  | Ransomware | Cover6 | [First Watch: Odapeeka Ransomware Investigation](../Cover6/Firstwatch/) | [Go ➡️](https://secplusreview.wordpress.com/tag/first-watch/)
 
 - [Sample Shift Handoff](sample-shift-handover.md)
