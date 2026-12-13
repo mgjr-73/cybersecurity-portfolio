@@ -90,10 +90,13 @@ Things I practiced in the Vulnerabilities tab:
  
 - Sorting findings by severity, name, or count.
    <img src="./images/install-05.png">
+&nbsp;   
 - Toggling grouping on and off. Grouped findings can show a **Mixed** severity label, which means the group contains findings at more than one severity. Drilling into the group shows the individual items.
    <img src="./images/install-08.png">
+&nbsp;
 - Drilling into findings to read the description, output, and solution.
    <img src="./images/install-04.png">
+&nbsp;
 - Checking the **Remediations** tab, which rolls findings up into suggested fixes.
    <img src="./images/install-07.png">
  
@@ -190,6 +193,7 @@ From Tenable's credentialed-check docs:
 - **Credentials > Host > Windows**
 - Choose the authentication method and enter the SMB account username and password.
    <img src="./images/install-17.png">
+&nbsp;
 - Save, then launch the scan.
    <img src="./images/install-18.png">
  
