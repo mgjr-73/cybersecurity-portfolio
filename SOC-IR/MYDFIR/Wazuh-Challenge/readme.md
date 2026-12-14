@@ -12,8 +12,21 @@ Learning activities include:
 - Investigating alerts and creating [analyst reports](./analyst-reports.md).
 
 You can build yours too! Here's the complete YouTube playlist for the [Wazuh SOC Analyst Challenge](https://www.youtube.com/show/VLPLR6URv8tFDJE?sbp=KgtkdUVpYlJHWU1Ib0AB)
+
+
 # Topology
 <img src="./images/vmware_lab_topology.svg" />
+
+## Daily Activities
+- [Day 1 - Deploy the Server](./day-1-deploy-the-server.md)
+- Day 2
+- Day 3
+- Day 4
+- Day 5
+- Day 6
+- Day 7
+
+
 
 
 &nbsp;
