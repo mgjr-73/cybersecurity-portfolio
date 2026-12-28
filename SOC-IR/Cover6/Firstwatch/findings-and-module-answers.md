@@ -306,12 +306,12 @@ Further investigation is required to determine if user `jchen` conducted further
   - The `linux_audit` logs contained 129 events.
   -  Audit telemetry showed a sequence of command executions under UID 1005 on August 25, 2026
   - Six commands were observed within the initial activity window: whoami, uname, cat, netstat, id, and ps. Several are consistent with host reconnaissance, including user identification (`whoami`, `id`), system information discovery (`uname`), process discovery (`ps`), and network connection discovery (`netstat`). The purpose of `cat` could not be established because the command arguments were unavailable.
-   <kbd>
+    <kbd>
       <img src="./images/fw-d5-03.png">
-    </kbd>)
- - These executions occurred within  2 minutes and 30 seconds, at consistent 30-second intervals suggesting deliberate, sequential command execution, but it could also be scripted or automated.
- - Additional commands `tar` and `curl` ran after more than 24 hours after the `ps` command. Their purpose cannot be established from the available audit fields because command-line arguments and parent-process information are unavailable. It does not establish that they were part of one uninterrupted operation but they could be important in the following day.
-  <kbd>
+    </kbd>
+  - These executions occurred within  2 minutes and 30 seconds, at consistent 30-second intervals suggesting deliberate, sequential command execution, but it could also be scripted or automated.
+  - Additional commands `tar` and `curl` ran after more than 24 hours after the `ps` command. Their purpose cannot be established from the available audit fields because command-line arguments and parent-process information are unavailable. It does not establish that they were part of one uninterrupted operation but they could be important in the following day.
+    <kbd>
       <img src="./images/fw-d5-04.png">
     </kbd>
 
@@ -322,14 +322,14 @@ Further investigation is required to determine if user `jchen` conducted further
 <details>
   <summary>Q1. List the six commands in order and map each to an ATT&CK technique. </summary>
 
-  | Time | Executable | Command | Possible investigative purpose | MITRE ATT&CK |
-  | --- | --- | --- | --- | --- |
-  | 03:20:00 | `/usr/bin/whoami` | `whoami` | Identify the current user | T1033: System Owner/User Discovery |
-  | 03:20:30 | `/usr/bin/uname` | `uname` | Identify system information | T1082: System Information Discovery |
-  | 03:21:00 | `/usr/bin/cat` | `cat` | Read file contents; target unknown | Cannot map it. Not enough information as to which file was being concatenated. |
-  | 03:21:30 | `/usr/bin/netstat` | `netstat` | Inspect network connections | T1049: System Network Connections Discovery |
-  | 03:22:00 | `/usr/bin/id` | `id` | Identify UID, GID, and group memberships | T1033: System Owner/User Discovery |
-  | 03:22:30 | `/usr/bin/ps` | `ps` | Enumerate running processes | T1057: Process Discovery |
+    | Time | Executable | Command | Possible investigative purpose | MITRE ATT&CK |
+    | --- | --- | --- | --- | --- |
+    | 03:20:00 | `/usr/bin/whoami` | `whoami` | Identify the current user | T1033: System Owner/User Discovery |
+    | 03:20:30 | `/usr/bin/uname` | `uname` | Identify system information | T1082: System Information Discovery |
+    | 03:21:00 | `/usr/bin/cat` | `cat` | Read file contents; target unknown | Cannot map it. Not enough information as to which file was being concatenated. |
+    | 03:21:30 | `/usr/bin/netstat` | `netstat` | Inspect network connections | T1049: System Network Connections Discovery |
+    | 03:22:00 | `/usr/bin/id` | `id` | Identify UID, GID, and group memberships | T1033: System Owner/User Discovery |
+    | 03:22:30 | `/usr/bin/ps` | `ps` | Enumerate running processes | T1057: Process Discovery |
 
 </details>
 
