@@ -106,7 +106,7 @@ Nessus identified that the Windows host is missing security updates. According t
 
 The Nessus plugin output reported that the following Windows system file had not been patched:
 
-File\*\*:\*\* `C:\Windows\system32\ntoskrnl.exe`
+File: `C:\Windows\system32\ntoskrnl.exe`
 
 | Plugin ID: | Detected Version | Expected Version | Missing Update | KB Release Date | Associated CVEs |
 | --- | --- | --- | --- | --- | --- |

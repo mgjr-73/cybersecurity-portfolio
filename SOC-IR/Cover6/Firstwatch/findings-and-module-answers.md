@@ -280,3 +280,95 @@ Further investigation is required to determine if user `jchen` conducted further
   If I'm using Splunk as my SIEM, I would use the query from this module as a starting point for building the detection and eventually tuning it to account for legitimate recurring traffic.
 
 </details>
+
+
+## Day 5: Internal Reconnaissance (Completed 12/19/26)
+<details>
+  <summary><strong>Pcap Investigation</strong></summary>
+  
+  - Analysis of the provided pcap file contained 145 captured packets, with majority of communications occurring between 67.205.138.164 and 104.248.231.191, mostly consisting of encrypted communications via SSH.
+
+    <kbd>
+      <img src="./images/fw-d5-01.png">
+    </kbd>
+      <kbd>
+      <img src="./images/fw-d5-02.png">
+    </kbd>
+    
+ - We know from previous days that 67.205.138.164 has conducted suspicious activity towards Odapeeka server 104.248.231.191.
+ - Since the communications were encrypted through SSH, we could not inspect the application-level contents of the sessions. However, the available network metadata provided context about the communicating hosts and their activity. Additional host telemetry was needed to investigate possible internal reconnaissance.
+    
+</details>
+
+<details>
+  <summary><strong>Splunk Investigation</strong></summary>
+  
+  - The `linux_audit` logs contained 129 events.
+  -  Audit telemetry showed a sequence of command executions under UID 1005 on August 25, 2026
+  - Six commands were observed within the initial activity window: whoami, uname, cat, netstat, id, and ps. Several are consistent with host reconnaissance, including user identification (`whoami`, `id`), system information discovery (`uname`), process discovery (`ps`), and network connection discovery (`netstat`). The purpose of `cat` could not be established because the command arguments were unavailable.
+   <kbd>
+      <img src="./images/fw-d5-03.png">
+    </kbd>)
+ - These executions occurred within  2 minutes and 30 seconds, at consistent 30-second intervals suggesting deliberate, sequential command execution, but it could also be scripted or automated.
+ - Additional commands `tar` and `curl` ran after more than 24 hours after the `ps` command. Their purpose cannot be established from the available audit fields because command-line arguments and parent-process information are unavailable. It does not establish that they were part of one uninterrupted operation but they could be important in the following day.
+  <kbd>
+      <img src="./images/fw-d5-04.png">
+    </kbd>
+
+  
+</details>
+
+### Module Questions and Answers
+<details>
+  <summary>Q1. List the six commands in order and map each to an ATT&CK technique. </summary>
+
+  | Time | Executable | Command | Possible investigative purpose | MITRE ATT&CK |
+  | --- | --- | --- | --- | --- |
+  | 03:20:00 | `/usr/bin/whoami` | `whoami` | Identify the current user | T1033: System Owner/User Discovery |
+  | 03:20:30 | `/usr/bin/uname` | `uname` | Identify system information | T1082: System Information Discovery |
+  | 03:21:00 | `/usr/bin/cat` | `cat` | Read file contents; target unknown | Cannot map it. Not enough information as to which file was being concatenated. |
+  | 03:21:30 | `/usr/bin/netstat` | `netstat` | Inspect network connections | T1049: System Network Connections Discovery |
+  | 03:22:00 | `/usr/bin/id` | `id` | Identify UID, GID, and group memberships | T1033: System Owner/User Discovery |
+  | 03:22:30 | `/usr/bin/ps` | `ps` | Enumerate running processes | T1057: Process Discovery |
+
+</details>
+
+<details>
+  <summary>Q2. What does auid tell you that uid alone might not?</summary>
+
+  - The `auid` field identifies the original user associated with a login session. It generally remains associated with the original login even when the user changes their effective identity using `sudo` or another privilege-switching mechanism.
+
+    `uid` identifies real user identity was associated with the process at the time. For example:
+
+    1.  User `analyst` logs in with UID `1005`.
+    
+    2.  Linux Audit records `auid=1005` for processes associated with that login.
+    
+    3.  The user runs `sudo` and becomes root (`uid=0`, `euid=0`).
+    
+    4.  The audit identity generally remains `auid=1005`.
+
+    This allows investigators to trace activity back to the original login identity even when a user changes privileges.
+</details>
+
+<details>
+  <summary>Q3. What would the audit configuration need to record for you to know what `cat` read</summary>
+
+  - The audit configuration would need to generate `EXECVE` records to capture command-line arguments. These records would show the arguments passed to `cat`, potentially revealing the filename or path it accessed. The host did not produce these records, so the available telemetry was insufficient to determine what `cat` read.
+
+</details>
+
+<details>
+  <summary>Q4. How would you phrase the link between UID 1005 and jchen in an incident report?</summary>
+
+  - Although the account name `jchen` was identified during the Initial Access investigation and associated with previously observed C2 activity, the available audit data does not establish a relationship between `jchen` and `UID 1005`. Additional host telemetry, such as account mappings and authentication records, would be required to confidently associate the observed command executions with a specific user.
+
+</details>
+
+<details>
+  <summary>Q5. Why did the PCAP show none of this activity?</summary>
+
+  - The PCAP contained encrypted SSH communications. The commands were executed on the host and recorded by Linux Audit, rather than transmitted as individually visible network events. Because the SSH session was encrypted, the PCAP did not expose the application-level contents of the session, including the commands being executed.
+
+</details>
+
