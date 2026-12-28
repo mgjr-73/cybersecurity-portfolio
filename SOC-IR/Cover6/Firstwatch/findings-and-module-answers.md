@@ -291,6 +291,7 @@ Further investigation is required to determine if user `jchen` conducted further
     <kbd>
       <img src="./images/fw-d5-01.png">
     </kbd>
+    &nbsp;
       <kbd>
       <img src="./images/fw-d5-02.png">
     </kbd>
